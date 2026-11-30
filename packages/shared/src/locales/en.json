@@ -1,0 +1,19 @@
+{
+  "app": { "name": "TavernTable", "tagline": "Your table, anywhere" },
+  "fl": {
+    "title": "Pull up a chair", "language": "Language", "theme": "Theme", "motion": "Animations",
+    "data": "Data usage", "role": "I'm usually the", "start": "Start playing",
+    "system": "System", "light": "Light", "dark": "Dark",
+    "full": "Full", "reduced": "Reduced", "off": "Off",
+    "normal": "Normal", "low": "Low data", "dm": "DM", "player": "Player",
+    "dataHint": "Low data sends fewer live updates and turns off previews."
+  },
+  "nav": { "home": "Home", "map": "Map", "sheet": "Sheet", "inventory": "Items", "dice": "Dice", "audio": "Audio" },
+  "home": {
+    "campaigns": "Campaigns", "new": "New campaign", "import": "Import .tavern file", "export": "Export",
+    "delete": "Delete", "empty": "No campaigns yet. Create one or import a .tavern file.",
+    "namePh": "Campaign name", "importFail": "Could not read that file: {{msg}}"
+  },
+  "soon": "Coming in a later milestone.",
+  "settings": { "title": "Settings", "close": "Close" }
+}
